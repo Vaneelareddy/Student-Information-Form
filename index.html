@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+
+        body{
+            border:1px solid black;
+            width:600px;
+            margin-left: 200px
+
+        }
+        fieldset{
+            width:250px;
+            margin:20px;
+             margin-left: 100px
+            
+        }
+       
+
+        
+    </style>
+   
+</head>
+<body>
+    <form action="/response.html" name="2">
+        <fieldset name="1">
+            <legend><strong>Student Information</strong></legend>
+        <table>
+            <tr>
+                <td><label>First name:</td>
+                <td> <input type="text" placeholder="Enter your firstname" required></td>
+        </tr>
+            <tr>
+                <td><label>Middle name:</label></td>
+            <td> <input type="text" placeholder="Enter your middlename"></td>
+        </tr>
+            <tr>
+                <td><label>Last name:</label></td>
+            <td><input type="text" placeholder="Enter your lastname" required></td>
+        </tr>
+            <tr>
+                <td> <label>Student Id:</label></td>
+            <td> <input type="text" placeholder="Enter your Id" required></td>
+        </tr>
+            <tr>
+                <td><label>DOB</label></td>
+            <td> <input type="datetime-local" placeholder="Enter your DOB" required></td>
+        </tr>
+            <tr>
+                <td> <label>Choose your gender: </label></td>
+            <td> <input type="radio" name="gender" value="male"><label>Male</label>
+         <input type="radio" name="gender" value="female"><label>Female</label>
+          <input type="radio" name="gender" value="custom"><label>Other</label> </td>
+        </tr>
+            <tr>
+                <td> <label>Father's Name:</label></td>
+            <td><input type="text" placeholder="Enter your father's name"></td>
+        </tr>
+            <tr>
+                <td><label>Mother's Name:</label></td>
+            <td> <input type="text" placeholder="Enter your mother's name"></td>
+        </tr>
+            <tr>
+                <td><label>Email:</label>
+        
+                 <td><input type="email" placeholder="Enter your email" required></td>
+        </tr>
+            <tr>
+                <td><label>Mobile No:</label></td>
+            <td><input type="tel" placeholder="Enter your mobile number" required pattern="[0-9]{10}"></td>
+        </tr>
+            <tr>
+                <td><label>Password:</label></td>
+            <td> <input type="password" placeholder="Enter the password" minlength="8" required></td>
+        </tr>
+            
+            <tr>
+                <td><label>Confirm password:</label></td>
+            <td> <input type="password" placeholder="Re-enter your password" minlength="8" required></td>
+        </tr>
+            <tr>
+                <td><label>Blood Group:</label></td>
+            <td> <select>
+                <option>--select blood group--</option>
+            <option>A+</option>
+             <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+             <option value="O+">O+</option>
+              <option value="O-">O-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+        </select></td>
+        </tr>
+            <tr>
+                <td><label>Select your department:</label></td>
+            <td><select>
+                <option>--select department--</option>
+            <option value="CSE">CSE</option>
+             <option value="AIML">AIML</option>
+              <option value="EEE">EEE</option>
+              <option value="ECE">ECE</option>
+             <option value="MECH">MECH</option>
+              <option value="CIVIL">CIVIL</option>
+              </select >
+            </td>
+        </tr>
+            <tr>
+                <td><label>Year of studying:</label></td>
+            <td> <select>
+                <option>--select year--</option>
+            <option value="1st year">1st Year</option>
+             <option value="2nd year">2nd Year</option>
+              <option value="3rd year">3rd Year</option>
+              <option value="4th year">4th Year</option><br>
+        </select></td>
+        </tr>
+            <tr>
+                <td> <label>Select course:</label></td>
+            <td> <select>
+                <option >select course--</option>
+            <option value="JAVA">JAVA</option>
+             <option value="HTML">HTML</option>
+              <option value="CSS">CSS</option>
+              <option value="JAVA SCRIPT">JAVA SCRIPT</option>
+              <option value="PYTHON">PYTHON</option>
+        </select></td>
+        </tr>
+            <tr>
+                <td> <label>Upload Photo(Passport size):</label></td>
+            <td><input type="file"></td>
+        </tr>
+            <tr>
+                <td><label>Address:</label></td>
+                  </tr>
+           
+      
+
+    </table>
+     <textarea placeholder="Enter your correct address" rows="8" cols="40"></textarea><br>
+     <input type="submit"><br><br>
+        <input type="reset"><br>
+        </fieldset>
+
+        
+    </form>
+</body>
+</html>
